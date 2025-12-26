@@ -57,7 +57,7 @@ Rule-Based NLP
 📂 Project Structure
 NLP-Based-Python-Code-Generator/
 │
-├── nl_to_python.py
+├── main.py
 ├── README.md
 
 Features
